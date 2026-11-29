@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Soukayna Betahi
 
-**AI & Data Engineering Student** | **Full-Stack Developer** | **Machine Learning Enthusiast**
+**AI & Data Engineering Student** | **Full-Stack Developer** | **Machine Learning**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/soukayna-betahi-53400135a) 
 [![Gmail](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:soukaynabetahi12@gmail.com)
@@ -10,7 +10,7 @@
 
 ## 📍 About Me
 
-I'm a 4th-year **AI Engineering student** at ENIAD Berkane (Morocco) with expertise in:
+I'm a 5th-year **AI Engineering student** at ENIAD Berkane (Morocco) with expertise in:
 - 🤖 **Machine Learning & AI** — Agent orchestration, LLM integration, anomaly detection
 - 💻 **Full-Stack Development** — React, Flutter, FastAPI, Node.js
 - 📊 **Data Science** — Python, pandas, scikit-learn, TensorFlow
@@ -82,7 +82,6 @@ Passionate about building **intelligent solutions** that solve real-world proble
 - 📊 Data Science & Analytics
 - 💻 Full-Stack Development
 - 🔧 DevOps & Automation
-- 🌍 AI for Social Good
 
 ---
 
