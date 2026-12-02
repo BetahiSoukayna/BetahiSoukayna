@@ -1,7 +1,7 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/BetahiSoukayna/BetahiSoukayna/main/banner.png" alt="Soukayna - AI Engineering Student" width="100%">
+<img src="https://raw.githubusercontent.com/BetahiSoukayna/BetahiSoukayna/banner.png" alt="Soukayna - AI Engineering Student" width="100%">
 <h1>👋 Hi, I'm Soukayna</h1>
-<h3>🤖 AI Engineering Student | Generative AI • RAG • AI Agents • Document AI</h3>
+<h3>🤖 AI Engineering Student | Generative AI • RAG • AI Agents</h3>
 <p>
   <a href="https://www.linkedin.com/in/soukayna-betahi-53400135a/"><img src="https://img.shields.io/badge/LinkedIn-Soukayna-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/BetahiSoukayna"><img src="https://img.shields.io/badge/GitHub-BetahiSoukayna-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
