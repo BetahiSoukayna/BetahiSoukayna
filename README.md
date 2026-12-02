@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/BetahiSoukayna/BetahiSoukayna/banner.png" alt="Soukayna - AI Engineering Student" width="100%">
+<img src="https://raw.githubusercontent.com/BetahiSoukayna/BetahiSoukayna/main/banner.png" alt="Soukayna - AI Engineering Student" width="100%">
 <h1>👋 Hi, I'm Soukayna</h1>
 <h3>🤖 AI Engineering Student | Generative AI • RAG • AI Agents</h3>
 <p>
